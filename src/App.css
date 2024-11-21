@@ -36,3 +36,23 @@
     transform: rotate(360deg);
   }
 }
+
+body {
+  background-color: lightgray;
+}
+
+.btn {
+  padding: 5px;
+}
+
+.card {
+  box-shadow: 0 3px 5px 0;
+  padding: 10px;
+  margin: 10px;
+  background-color: aliceblue;
+}
+
+.search {
+  padding: 5px;
+  margin: 10px;
+}
