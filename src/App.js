@@ -1,20 +1,15 @@
 import "./App.css";
-import Card from "./redux/components/Card";
-import { useDispatch } from "react-redux";
+import Cart from "./redux/components/Cart";
+import Product from "./redux/components/Product";
+import { products } from "./products";
 
 function App() {
-  const dispatch = useDispatch();
-
   return (
-    <div className="App">
-      <button onClick={(e) => dispatch({ type: "INCREMENT" })}>
-        Increment
-      </button>
-      <Card />
-
-      <button onClick={(e) => dispatch({ type: "DECREMENT" })}>
-        Decrement
-      </button>
+    <div className="App row">
+      <Cart />
+      {products.map((product) => (
+        <Product key={product.id} product={product} />
+      ))}
     </div>
   );
 }
