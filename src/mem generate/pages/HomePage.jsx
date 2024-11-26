@@ -14,7 +14,9 @@ const HomePage = () => {
   return (
     <div className="row">
       {data ? (
-        data.map((mem) => <MemCard id={mem.id} name={mem.name} url={mem.url} />)
+        data.map((mem) => (
+          <MemCard key={mem.id} id={mem.id} name={mem.name} url={mem.url} />
+        ))
       ) : (
         <></>
       )}
