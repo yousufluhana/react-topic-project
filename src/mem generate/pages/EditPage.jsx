@@ -8,7 +8,7 @@ const EditPage = () => {
   const memRef = createRef();
   const [count, setCount] = useState(0);
   const [params] = useSearchParams();
-  console.log(params.get("url"));
+  // console.log(params.get("url"));
 
   const addText = () => {
     setCount(count + 1);

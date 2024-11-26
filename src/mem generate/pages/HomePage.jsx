@@ -10,7 +10,6 @@ const HomePage = () => {
       //   console.log(data.data.memes);
     });
   }, []);
-  console.log(data);
 
   return (
     <div className="row">
